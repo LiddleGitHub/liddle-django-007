@@ -1,0 +1,13 @@
+{% extends "master.html" %}
+
+{% block title %}{{ mycows.firstname }} {{ mycows.lastname }}{% endblock %}
+
+{% block content %}
+
+<h1>{{ mycows.firstname }} {{ mycows.lastname }}</h1>
+<p>Phone: {{ mycows.phone }}</p>
+<p>Cow since: {{ mycows.joined_date }}</p>
+
+<p>Back to <a href="/cows">Cows</a></p>
+
+{% endblock %}

@@ -37,6 +37,13 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    'app', # 2025.11.09
+
+    'django_bootstrap5', #'bootstrap5',
+
+    'cows',
+    'app010',                  # python manage.py startapp app010
 ]
 
 MIDDLEWARE = [

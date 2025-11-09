@@ -1,0 +1,14 @@
+{% extends "master.html" %}
+
+{% block title %}
+My Cows Club - List of all cows
+{% endblock %}
+
+{% block content %}
+<h1>Cows</h1>
+<ul>
+    {% for x in mycows %}
+    <li><a href="/cows/cow/{{ x.id }}">{{ x.firstname }} {{ x.lastname }}</a></li>
+    {% endfor %}
+</ul>
+{% endblock %}
